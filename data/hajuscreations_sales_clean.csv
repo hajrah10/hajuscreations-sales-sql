@@ -1,0 +1,130 @@
+order_id,order_date,order_time,channel,event_name,square_online_store,customer_key,category,item_name,qty,gross_sales,discount,net_sales
+O001,2022-09-09,17:21:33,online,,True,,,BLM Stickers,1.0,4.99,0.0,4.99
+O002,2022-10-06,21:16:10,online,,False,C001,Custom Stickers,Custom Name Stickers,1.0,4.99,-0.99,4.0
+O003,2022-10-06,21:19:34,online,,False,C001,Custom Stickers,Custom Name Stickers,1.0,4.99,-0.99,4.0
+O004,2022-10-06,21:25:33,online,,False,C002,,Baby Chick Meme Sticker,1.0,2.99,0.0,2.99
+O004,2022-10-06,21:25:33,online,,False,C002,,Hijabi Stickers,1.0,4.99,0.0,4.99
+O005,2022-10-06,21:26:14,online,,False,C002,,Hijabi Stickers,1.0,4.99,0.0,4.99
+O005,2022-10-06,21:26:14,online,,False,C002,,Baby Chick Meme Sticker,1.0,2.99,0.0,2.99
+O006,2022-10-06,21:36:36,online,,False,C003,Custom Stickers,Custom Portrait Stickers,1.0,8.74,0.0,8.74
+O006,2022-10-06,21:36:36,online,,False,C003,,Baby Chick Meme Sticker,1.0,2.99,0.0,2.99
+O007,2022-10-06,21:37:23,online,,False,C003,Custom Stickers,Custom Portrait Stickers,1.0,8.74,0.0,8.74
+O007,2022-10-06,21:37:23,online,,False,C003,,Baby Chick Meme Sticker,1.0,2.99,0.0,2.99
+O008,2022-11-02,23:01:14,online,,False,C004,Color Themed Stickers,Green Themed Stickers,1.0,4.99,0.0,4.99
+O009,2022-11-02,23:01:37,online,,False,C004,Color Themed Stickers,Green Themed Stickers,1.0,4.99,0.0,4.99
+O010,2022-11-23,16:52:59,online,,False,C005,,Custom Amount,1.0,10.5,0.0,10.5
+O011,2023-01-11,17:47:43,online,,False,C006,,Baby Chick Meme Sticker,2.0,5.98,0.0,5.98
+O011,2023-01-11,17:47:43,online,,False,C006,Color Themed Stickers,Green Themed Stickers,1.0,4.99,0.0,4.99
+O011,2023-01-11,17:47:43,online,,False,C006,,Oil Paint Flower Sticker,1.0,2.99,0.0,2.99
+O011,2023-01-11,17:47:43,online,,False,C006,,Mushroom Stickers,2.0,5.98,0.0,5.98
+O011,2023-01-11,17:47:43,online,,False,C006,,Pastel Smiley Face Stickers,2.0,5.98,0.0,5.98
+O012,2023-01-22,17:53:35,online,,False,C002,,Custom Amount,1.0,5.0,0.0,5.0
+O013,2023-03-04,14:47:44,online,,False,C007,,Custom Amount,1.0,6.0,0.0,6.0
+O014,2023-03-04,14:50:13,online,,False,C007,,Custom Amount,1.0,6.0,0.0,6.0
+O015,2023-03-31,06:28:10,online,,False,C001,,Custom Amount,1.0,6.5,0.0,6.5
+O016,2023-03-31,06:30:55,online,,False,,,Custom Amount,1.0,8.0,0.0,8.0
+O017,2023-03-31,06:32:06,online,,False,C008,,Custom Amount,1.0,8.0,0.0,8.0
+O018,2023-04-04,15:36:52,online,,False,C009,,Custom Amount,1.0,12.0,0.0,12.0
+O019,2023-04-23,19:00:27,online,,False,C010,,Custom Amount,1.0,2.0,0.0,2.0
+O020,2023-07-04,21:29:10,online,,True,C010,,Quran 3:139 Sticker,2.0,7.5,0.0,7.5
+O021,2023-08-06,10:29:58,pop-up,Klyde Warren Park,False,C011,,Custom Amount,1.0,2.5,0.0,2.5
+O022,2023-08-06,10:37:12,pop-up,Klyde Warren Park,False,C012,Tote Bags,Coffee and Conchas Tote Bag,1.0,12.0,0.0,12.0
+O023,2023-08-06,10:39:23,pop-up,Klyde Warren Park,False,C013,Water Bottles,Daisy Pattern Water Bottle,1.0,8.0,0.0,8.0
+O024,2023-08-06,10:58:05,pop-up,Klyde Warren Park,False,C014,Mini Journals,Melting Smileys Mini Journal,3.0,15.0,0.0,15.0
+O025,2023-08-06,11:12:50,pop-up,Klyde Warren Park,False,C015,Tote Bags,Le Fleuriste Tote Bag,1.0,12.0,0.0,12.0
+O026,2023-08-06,11:15:59,pop-up,Klyde Warren Park,False,C016,Greeting Cards,Happy B’Day Card,1.0,1.75,0.0,1.75
+O027,2023-08-06,11:32:54,pop-up,Klyde Warren Park,False,,Mini Journals,Quran 8:30 Mini Journal,1.0,5.0,0.0,5.0
+O027,2023-08-06,11:32:54,pop-up,Klyde Warren Park,False,,Mini Journals,Daily Planner Mini Journal,1.0,5.0,0.0,5.0
+O028,2023-08-06,11:37:56,pop-up,Klyde Warren Park,False,,,Custom Amount,1.0,10.85,0.0,10.85
+O029,2023-08-06,12:09:55,pop-up,Klyde Warren Park,False,C017,Mini Journals,Quran 8:30 Mini Journal,1.0,5.0,0.0,5.0
+O030,2023-08-06,12:34:33,pop-up,Klyde Warren Park,False,,Trio Sticker Packs,Red Trio Stickers,1.0,3.75,0.0,3.75
+O030,2023-08-06,12:34:33,pop-up,Klyde Warren Park,False,,,Mushroom Stickers,1.0,3.75,0.0,3.75
+O030,2023-08-06,12:34:33,pop-up,Klyde Warren Park,False,,Greeting Cards,Get Well Soon Card,1.0,1.75,0.0,1.75
+O031,2023-08-06,12:35:55,pop-up,Klyde Warren Park,False,C018,Trio Sticker Packs,Red Trio Stickers,1.0,3.75,0.0,3.75
+O031,2023-08-06,12:35:55,pop-up,Klyde Warren Park,False,C018,,Mushroom Stickers,1.0,3.75,0.0,3.75
+O031,2023-08-06,12:35:55,pop-up,Klyde Warren Park,False,C018,Greeting Cards,Get Well Soon Card,1.0,1.75,0.0,1.75
+O031,2023-08-06,12:35:55,pop-up,Klyde Warren Park,False,C018,Water Bottles,Vintage Soda Can Water Bottle,1.0,8.0,0.0,8.0
+O032,2023-08-06,12:36:47,pop-up,Klyde Warren Park,False,,Tote Bags,Sabr (Patience) Islamic Tote Bag,1.0,12.0,0.0,12.0
+O033,2023-08-06,12:38:50,pop-up,Klyde Warren Park,False,C016,Tote Bags,Sabr (Patience) Islamic Tote Bag,1.0,12.0,0.0,12.0
+O034,2023-08-06,12:52:20,pop-up,Klyde Warren Park,False,C016,Greeting Cards,Thanks A Bunch Card,1.0,1.75,0.0,1.75
+O034,2023-08-06,12:52:20,pop-up,Klyde Warren Park,False,C016,Greeting Cards,A Big Thank You Card,1.0,1.75,0.0,1.75
+O035,2023-08-06,12:59:59,pop-up,Klyde Warren Park,False,,,Quran 31:17 Sticker,1.0,3.75,0.0,3.75
+O035,2023-08-06,12:59:59,pop-up,Klyde Warren Park,False,,Mini Journals,Quran 8:30 Mini Journal,1.0,5.0,0.0,5.0
+O036,2023-08-11,18:35:00,online,,False,C002,,Blue Hijabi Sticker,1.0,1.45,0.0,1.45
+O036,2023-08-11,18:35:00,online,,False,C002,,Pink Floral Alhamdulillah Sticker,1.0,1.45,0.0,1.45
+O036,2023-08-11,18:35:00,online,,False,C002,Custom Stickers,Custom Name Stickers,1.0,1.1,0.0,1.1
+O037,2023-09-29,18:44:46,online,,False,C018,,Custom Design Sticker,2.0,5.0,0.0,5.0
+O038,2023-10-05,22:56:01,online,,False,C009,Custom Stickers,Custom Image Stickers,7.0,10.5,0.0,10.5
+O039,2023-12-13,21:22:39,online,,False,,Greeting Cards,Wishing You Well Card,1.0,1.75,0.0,1.75
+O040,2023-12-15,10:10:56,online,,False,C019,,Custom Amount,1.0,10.0,0.0,10.0
+O041,2024-06-25,00:12:49,online,,True,C020,Holiday and Event Stickers,Eid Mubarak Stickers - Beige Arabic,1.0,6.49,0.0,6.49
+O041,2024-06-25,00:12:49,online,,True,C020,Holiday and Event Stickers,Happy Ramadan Stickers,2.0,11.98,0.0,11.98
+O042,2024-07-28,13:45:32,online,,True,C021,Greeting Cards,Happy B’Day Image Card,1.0,1.75,0.0,1.75
+O043,2024-08-20,13:47:56,online,,True,,,Brown Coffee Sticker,1.0,3.75,0.0,3.75
+O044,2024-10-27,11:51:13,pop-up,Klyde Warren Park,False,C022,Trio Sticker Packs,Space Trio Stickers,1.0,3.75,0.0,3.75
+O044,2024-10-27,11:51:13,pop-up,Klyde Warren Park,False,C022,,Chai Addict Sticker,1.0,3.75,0.0,3.75
+O044,2024-10-27,11:51:13,pop-up,Klyde Warren Park,False,C022,,Pink Floral Alhamdulillah Sticker,1.0,3.75,0.0,3.75
+O045,2024-10-27,13:19:59,pop-up,Klyde Warren Park,False,C023,Trio Sticker Packs,Pastel Smileys Trio Stickers,1.0,3.75,0.0,3.75
+O046,2024-10-27,13:52:49,pop-up,Klyde Warren Park,False,,,Custom Amount,1.0,5.0,0.0,5.0
+O047,2024-10-27,14:42:16,pop-up,Klyde Warren Park,False,,,Custom Amount,1.0,12.0,0.0,12.0
+O048,2024-12-15,15:50:51,online,,True,C024,,Custom Amount,1.0,21.5,0.0,21.5
+O049,2026-04-14,11:45:02,in-person event,,False,,,Custom Amount,1.0,7.0,0.0,7.0
+O050,2026-04-14,12:13:09,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O051,2026-04-14,12:14:06,in-person event,,False,,,Custom Amount,1.0,5.0,0.0,5.0
+O052,2026-04-14,12:20:19,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O053,2026-04-14,12:30:32,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O054,2026-04-14,12:32:44,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O055,2026-04-14,12:37:01,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O056,2026-04-14,12:40:00,in-person event,,False,,,Custom Amount,1.0,7.0,0.0,7.0
+O057,2026-04-14,12:42:38,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O058,2026-04-14,12:50:24,in-person event,,False,,,Custom Amount,1.0,5.0,0.0,5.0
+O059,2026-04-14,12:52:01,in-person event,,False,C025,,Custom Amount,1.0,5.0,0.0,5.0
+O060,2026-04-14,12:55:18,in-person event,,False,,,Custom Amount,1.0,5.0,0.0,5.0
+O061,2026-04-14,12:55:34,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O062,2026-04-14,13:00:36,in-person event,,False,,,Custom Amount,1.0,7.0,0.0,7.0
+O063,2026-04-14,13:08:17,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O064,2026-04-14,13:08:45,in-person event,,False,,,Custom Amount,1.0,5.0,0.0,5.0
+O065,2026-04-14,13:10:51,in-person event,,False,C026,,Custom Amount,1.0,7.0,0.0,7.0
+O066,2026-04-14,13:15:39,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O067,2026-04-14,13:16:45,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O068,2026-04-14,13:19:10,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O069,2026-04-14,13:42:00,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O070,2026-04-14,13:42:22,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O071,2026-04-14,13:43:43,in-person event,,False,,,Custom Amount,1.0,7.0,0.0,7.0
+O072,2026-04-14,13:48:26,in-person event,,False,,,Custom Amount,1.0,5.0,0.0,5.0
+O073,2026-04-14,13:55:24,in-person event,,False,,,Custom Amount,1.0,7.0,0.0,7.0
+O074,2026-04-14,14:01:52,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O075,2026-04-14,14:19:18,in-person event,,False,,,Custom Amount,1.0,5.0,0.0,5.0
+O076,2026-04-14,14:23:46,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O077,2026-04-20,13:58:53,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O078,2026-04-20,14:00:54,in-person event,,False,,,Custom Amount,1.0,3.0,0.0,3.0
+O079,2026-04-20,14:31:19,in-person event,,False,,,Custom Amount,1.0,5.0,0.0,5.0
+O080,2026-04-20,14:32:49,in-person event,,False,,,Custom Amount,1.0,9.0,0.0,9.0
+O081,2026-04-20,14:33:36,in-person event,,False,,,Custom Amount,1.0,5.0,0.0,5.0
+O082,2026-04-20,14:34:59,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O083,2026-04-20,14:35:53,in-person event,,False,,,Custom Amount,1.0,5.0,0.0,5.0
+O084,2026-04-20,14:37:01,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O085,2026-04-20,14:48:41,in-person event,,False,,,Custom Amount,1.0,10.0,0.0,10.0
+O086,2026-04-20,14:50:13,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O087,2026-04-20,14:56:28,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O088,2026-04-20,15:00:46,in-person event,,False,,,Custom Amount,1.0,9.0,0.0,9.0
+O089,2026-04-20,15:01:49,in-person event,,False,,,Custom Amount,1.0,15.0,0.0,15.0
+O090,2026-04-20,15:05:50,in-person event,,False,,,Custom Amount,1.0,3.0,0.0,3.0
+O091,2026-04-20,15:07:20,in-person event,,False,,,Custom Amount,1.0,5.0,0.0,5.0
+O092,2026-04-20,15:11:03,in-person event,,False,C027,,Custom Amount,1.0,5.0,0.0,5.0
+O093,2026-04-20,15:13:39,in-person event,,False,,,Custom Amount,1.0,3.0,0.0,3.0
+O094,2026-04-20,15:19:10,in-person event,,False,,,Custom Amount,1.0,5.0,0.0,5.0
+O095,2026-04-20,15:20:38,in-person event,,False,C028,,Custom Amount,1.0,6.0,0.0,6.0
+O096,2026-04-20,15:21:14,in-person event,,False,,,Custom Amount,1.0,7.0,0.0,7.0
+O097,2026-04-20,15:22:19,in-person event,,False,,,Custom Amount,1.0,5.0,0.0,5.0
+O098,2026-04-20,15:23:56,in-person event,,False,,,Custom Amount,1.0,10.0,0.0,10.0
+O099,2026-04-20,15:26:46,in-person event,,False,,,Custom Amount,1.0,7.0,0.0,7.0
+O100,2026-04-20,15:27:24,in-person event,,False,,,Custom Amount,1.0,6.0,0.0,6.0
+O101,2026-04-20,15:46:59,in-person event,,False,,,Custom Amount,1.0,3.0,0.0,3.0
+O102,2026-04-20,15:47:39,in-person event,,False,,,Custom Amount,1.0,3.0,0.0,3.0
+O103,2026-04-20,15:50:36,in-person event,,False,,,Custom Amount,1.0,5.0,0.0,5.0
+O104,2026-04-20,15:57:55,in-person event,,False,,,Custom Amount,1.0,5.0,0.0,5.0
+O105,2026-04-20,16:08:55,in-person event,,False,,,Custom Amount,1.0,5.0,0.0,5.0
+O106,2026-04-20,16:18:18,in-person event,,False,,,Custom Amount,1.0,12.0,0.0,12.0
+O107,2026-04-20,16:21:11,in-person event,,False,,,Custom Amount,1.0,3.0,0.0,3.0
+O108,2026-04-20,16:35:46,in-person event,,False,,,Custom Amount,1.0,4.0,0.0,4.0
