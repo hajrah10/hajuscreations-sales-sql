@@ -1,7 +1,7 @@
 -- HajusCreations sales analysis (SQLite)
 -- Run python/load_data.py first to build hajuscreations.db.
--- Queries 1-8 use the "sales" view (the 3 tables joined into one flat table).
--- Queries 9-10 query the 3 tables directly with JOINs.
+-- Queries 1-7 use the "sales" view (the 3 tables joined into one flat table).
+-- Queries 8-9 query the 3 tables directly with JOINs.
 -- Each query starts with a numbered title line so python/run_queries.py can split them.
 
 -- Q1. Business snapshot
@@ -9,9 +9,7 @@
 -- because one order can have several rows.
 SELECT COUNT(*)                                            AS line_items,
        COUNT(DISTINCT order_id)                            AS orders,
-       ROUND(SUM(gross_sales), 2)                          AS gross_sales,
-       ROUND(SUM(discount), 2)                             AS discounts,
-       ROUND(SUM(net_sales), 2)                            AS net_sales,
+       COUNT(DISTINCT item_name)                           AS products,
        ROUND(SUM(net_sales) / COUNT(DISTINCT order_id), 2) AS avg_order_value
 FROM sales;
 
@@ -20,12 +18,11 @@ FROM sales;
 -- adds up all channels so each row can show its share of the total.
 SELECT channel,
        COUNT(DISTINCT order_id)                                        AS orders,
-       ROUND(SUM(net_sales), 2)                                        AS net_sales,
        ROUND(SUM(net_sales) / COUNT(DISTINCT order_id), 2)             AS avg_order_value,
        ROUND(100.0 * SUM(net_sales) / SUM(SUM(net_sales)) OVER (), 1)  AS pct_of_revenue
 FROM sales
 GROUP BY channel
-ORDER BY net_sales DESC;
+ORDER BY pct_of_revenue DESC;
 
 -- Q3. In-person selling days: revenue and sales per hour
 -- Looks only at pop-ups and events. The selling window is estimated from the first to
@@ -44,25 +41,7 @@ WHERE channel IN ('pop-up', 'in-person event')
 GROUP BY order_date, channel, event_name
 ORDER BY order_date;
 
--- Q4. Revenue by year with change from the previous year in the data (CTE + LAG)
--- The CTE totals each year first. LAG() pulls the previous year's total onto the
--- same row so the change can be calculated.
-WITH yearly AS (
-    SELECT strftime('%Y', order_date)   AS year,
-           COUNT(DISTINCT order_id)     AS orders,
-           ROUND(SUM(net_sales), 2)     AS net_sales
-    FROM sales
-    GROUP BY year
-)
-SELECT year,
-       orders,
-       net_sales,
-       LAG(net_sales) OVER (ORDER BY year)                        AS prev_year_sales,
-       ROUND(net_sales - LAG(net_sales) OVER (ORDER BY year), 2)  AS change
-FROM yearly
-ORDER BY year;
-
--- Q5. Top named products (excluding "Custom Amount")
+-- Q4. Top named products (excluding "Custom Amount")
 -- "Custom Amount" is a manual price typed into Square with no product name, so it is
 -- left out to rank the real products by revenue and units sold.
 SELECT item_name,
@@ -75,18 +54,17 @@ GROUP BY item_name, category
 ORDER BY net_sales DESC, units DESC
 LIMIT 10;
 
--- Q6. Data quality check: how much revenue has no product name?
+-- Q5. Data quality check: how much revenue has no product name?
 -- CASE WHEN splits each channel's revenue into named items vs "Custom Amount" entries.
 SELECT channel,
-       ROUND(SUM(CASE WHEN item_name = 'Custom Amount' THEN net_sales ELSE 0 END), 2) AS custom_amount_sales,
-       ROUND(SUM(net_sales), 2)                                                       AS total_sales,
+       COUNT(DISTINCT order_id)                                                       AS orders,
        ROUND(100.0 * SUM(CASE WHEN item_name = 'Custom Amount' THEN net_sales ELSE 0 END)
              / SUM(net_sales), 1)                                                     AS pct_unnamed
 FROM sales
 GROUP BY channel
 ORDER BY pct_unnamed DESC;
 
--- Q7. Repeat vs. one-time customers (CTE)
+-- Q6. Repeat vs. one-time customers (CTE)
 -- Only orders with a customer attached can be tracked. The CTE counts orders and spend
 -- per customer, and the outer query compares one-time and repeat buyers.
 WITH customer_orders AS (
@@ -105,7 +83,7 @@ SELECT CASE WHEN orders >= 2 THEN 'Repeat (2+ orders)' ELSE 'One-time' END AS cu
 FROM customer_orders
 GROUP BY customer_type;
 
--- Q8. Order size bands for in-person sales (CASE buckets)
+-- Q7. Order size bands for in-person sales (CASE buckets)
 -- Totals each pop-up or event order, then sorts orders into price bands.
 WITH order_totals AS (
     SELECT order_id, SUM(net_sales) AS order_total
@@ -124,7 +102,7 @@ FROM order_totals
 GROUP BY order_size
 ORDER BY order_size;
 
--- Q9. Category performance (JOIN across all 3 tables)
+-- Q8. Category performance (JOIN across all 3 tables)
 -- order_items holds the money, products holds the category, orders holds the channel.
 -- Excludes "Custom Amount" because it has no category.
 SELECT COALESCE(p.category, 'Uncategorized')  AS category,
@@ -140,7 +118,7 @@ WHERE p.item_name <> 'Custom Amount'
 GROUP BY category
 ORDER BY net_sales DESC;
 
--- Q10. Products that sold both online and in person (JOIN + HAVING)
+-- Q9. Products that sold both online and in person (JOIN + HAVING)
 -- HAVING filters groups after GROUP BY: keeps only products sold in 2+ channels.
 SELECT p.item_name,
        COUNT(DISTINCT o.channel)          AS channels,
