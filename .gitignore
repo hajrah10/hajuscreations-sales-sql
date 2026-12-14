@@ -1,0 +1,4 @@
+*.db
+__pycache__/
+raw_exports/
+.DS_Store
